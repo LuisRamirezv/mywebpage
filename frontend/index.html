@@ -1,145 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <title>LUIS-R1# show version</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  
-  <!-- Add Favicon (Website Icon) Here -->
-  <link rel="icon" type="image/x-icon" href="nelson.png" />
-  <!-- Optional: PNG fallback for modern browsers -->
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-
-  <link rel="stylesheet" href="main.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luis Ramirez Vega | Projects</title>
+  <link rel="icon" type="image/png" href="nelson.png">
+  <link rel="stylesheet" href="style.css">
   <script src="main.js" defer></script>
 </head>
-
 <body>
-  <div class="ios-terminal">
-
-    <!-- 1) COPILOT CLI STYLE ASCII BANNER -->
-    <header class="ios-block copilot-header">
-      <div class="frame-container">
-        <!-- Frame Corners -->
-        <div class="frame-corner top-left">┌</div>
-        <div class="frame-corner top-right">┐</div>
-        
-        <div class="header-content">
-          <div class="copilot-subtitle">Welcome to Cisco IOS</div>
-          
-<pre class="ascii-copilot">
- _       _    _ _____  _____ 
-| |     | |  | |_   _|/ ____|
-| |     | |  | | | | | (___  
-| |     | |  | | | |  \___ \ 
-| |____ | |__| |_| |_ ____) |
-|______| \____/|_____|_____/ 
-                              
- _____            __  __ _____ _____  ______ ______ 
-|  __ \   /\    |  \/  |_   _|  __ \|  ____|___  / 
-| |__) | /  \   | \  / | | | | |__) | |__     / /  
-|  _  / / /\ \  | |\/| | | | |  _  /|  __|   / /   
-| | \ \/ ____ \ | |  | |_| |_| | \ \| |____ / /__  
-|_|  \_\/    \_\|_|  |_|_____|_|  \_\______|_____| 
-</pre>
-
-          <div class="copilot-subtext">CLI Version 15.2.2E6</div>
-        </div>
-
-        <div class="frame-corner bottom-left">└</div>
-        <div class="frame-corner bottom-right">┘</div>
-      </div>
-
-      <div class="banner-text">
-        <p>Cisco IOS Software, C2960 Software (C2960-LANBASEK9-M), Version 15.2(2)E6, RELEASE SOFTWARE (fc1)</p>
-        <p>Technical Support: <a href="http://www.cisco.com/techsupport" target="_blank" rel="noopener noreferrer">http://www.cisco.com/techsupport</a></p>
-        <p>Copyright (c) 1986-2025 by Cisco Systems, Inc.</p>
-        <br />
-        <p>LUIS-R1 uptime is 342 days, 12 hours, 04 minutes</p>
-        <p>System image file is "flash:c2960-lanbasek9-mz.152-2.E6.bin"</p>
+  <aside>
+    <img class="avatar" src="https://github.com/LuisRamirezv.png" alt="Luis Ramirez Vega" width="120" height="120">
+    <h1>Luis Ramirez Vega</h1>
+    <p>I'm an IT and cloud student at CCT College Dublin, studying BSc (Hons) Computing &amp; IT. I have a passion for technology and self-learning, with a particular interest in networking, cloud and IoT. I'm currently studying for the Juniper Networks Certified Associate (JNCIA) certification.</p>
+    <nav>
+      <a href="https://github.com/LuisRamirezv">GitHub</a>
+      <a href="https://www.linkedin.com/in/luisramirezvega/">LinkedIn</a>
+      <a href="https://www.credly.com/users/luis-ramirez-vega">Credly</a>
+    </nav>
+    <small>Visitors: <span id="counter">...</span></small>
+  </aside>
+  <main>
+    <header>
+      <h2>My <b>latest work</b></h2>
+      <div class="filters">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="networking" aria-pressed="false">Networking</button>
+        <button data-filter="iot" aria-pressed="false">IoT</button>
+        <button data-filter="certs" aria-pressed="false">Certifications</button>
       </div>
     </header>
-
-    <!-- 2) SHOW VERSION & CONTACT -->
-    <section class="ios-block">
-      <div class="prompt-line">LUIS-R1# <span class="ios-cmd">show version</span></div>
-      <div class="ios-output">
-        <p><strong>System Owner:</strong> Luis Ramirez Vega</p>
-        <p><strong>Role:</strong> IT & Cloud Student @ <a href="https://www.cct.ie/" target="_blank" rel="noopener noreferrer">CCT College Dublin</a></p>
-        <p><strong>Location:</strong> Dublin, Ireland (BSc Hons Computing & IT)</p>
-        <!-- <p><strong>Hosting Provider:</strong> <a href="https://azure.microsoft.com/en-us" target="_blank" rel="noopener noreferrer">Microsoft Azure Static Web Apps</a></p> -->
-        <p><strong>Visitor Counter:</strong> <span id="counter" class="ios-highlight">...</span> hits logged</p>
-        <!-- <p><strong>Canvas App:</strong> <a href="blackboard.html" target="_blank">[Execute blackboard.exe]</a></p> -->
-        <br />
-        <p class="comment">! Contact Information</p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/luisramirezvega/" target="_blank">linkedin.com/in/luisramirezvega</a></p>
-        <p>GitHub:   <a href="https://github.com/LuisRamirezv/" target="_blank">github.com/LuisRamirezv</a></p>
-      </div>
-    </section>
-
-    <!-- 3) SHOW IP INTERFACE BRIEF -->
-    <section class="ios-block">
-      <div class="prompt-line">LUIS-R1# <span class="ios-cmd">show ip interface brief</span></div>
-      <div class="ios-output">
-        <div class="ios-table">
-          <div class="table-header">
-            <span>Interface</span>
-            <span>IP-Address</span>
-            <span>Status</span>
-            <span>Protocol</span>
-          </div>
-          <div class="table-row">
-            <span>Gi0/1 (CCNA 1.1)</span>
-            <span>192.168.10.1</span>
-            <span class="status-up">up</span>
-            <span class="status-up">up</span>
-          </div>
-          <div class="table-row">
-            <span>Gi0/2 (BSc-Computing-IT)</span>
-            <span>10.0.1.1</span>
-            <span class="status-up">up</span>
-            <span class="status-up">up</span>
-          </div>
-          <div class="table-row">
-            <span>Gi0/3 (AWS-Practitioner)</span>
-            <span>10.0.2.5</span>
-            <span class="status-up">up</span>
-            <span class="status-up">up</span>
-          </div>
-          <div class="table-row">
-            <span>Gi0/4 (Azure-Fundamentals)</span>
-            <span>10.0.3.5</span>
-            <span class="status-up">up</span>
-            <span class="status-up">up</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4) SHOW IP PROJECTS & VOLUNTEERING -->
-    <section class="ios-block">
-      <div class="prompt-line">LUIS-R1# <span class="ios-cmd">show ip projects</span></div>
-      <div class="ios-output">
-        <p>S 10.200.0.0/16 [1/0] via Github repo: <a href="https://github.com/LuisRamirezv/Lab1-SSH-Catalys2960-c" target="_blank">Lab1-SSH-Catalys2960-c</a></p>
-        <p class="indent">Description: Cisco 2960-C Physical Switch Setup, SSH Config, Trunking & VLAN Topologies.</p>
-      </div>
-
-      <br />
-
-      <div class="prompt-line">LUIS-R1# <span class="ios-cmd">show running-config | section volunteering</span></div>
-      <div class="ios-output">
-        <p class="comment">! Volunteer Memberships</p>
-        <p>member-of "Irish Civil Defence"</p>
-        <p>member-of "CCT College Dublin - Peer Networking Mentor"</p>
-        <p>member-of "Irish Computer Society (ICS)"</p>
-      </div>
-    </section>
-
-    <!-- PROMPT WITH CURSOR -->
-    <div class="prompt-line">LUIS-R1# <span class="block-cursor">&nbsp;</span></div>
-
-  </div>
+    <div class="grid">
+      <a class="tile" data-cat="iot" href="https://github.com/LuisRamirezv/Raspberry-Pi-Pico-to-AWS-IoT">
+        <img src="pictures/pico-edited-2.jpg" alt="" width="600" height="750">
+        <span>Raspberry Pi Pico to AWS IoT</span>
+      </a>
+      <a class="tile" data-cat="networking" href="https://github.com/LuisRamirezv/CISCO-Packet-Tracer-Practices">
+        <img src="pictures/packet.jpeg" alt="" width="600" height="450">
+        <span>Cisco Packet Tracer practices</span>
+      </a>
+      <a class="tile" data-cat="certs" href="https://www.credly.com/users/luis-ramirez-vega">
+        <img src="pictures/cisco-cert.jpg" alt="" width="600" height="450">
+        <em>View badges on Credly</em>
+      </a>
+      <a class="tile" data-cat="networking" href="https://github.com/LuisRamirezv/Lab1-SSH-Catalys2960-c">
+        <img src="pictures/switch.jpg" alt="" width="600" height="600">
+        <span>SSH lab on a Catalyst 2960-C</span>
+      </a>
+      <a class="tile" data-cat="iot" href="https://github.com/LuisRamirezv/IoT-Server-Room-Temp-Monitoring-System">
+        <img src="pictures/pico-edited.jpg" alt="" width="600" height="450">
+        <span>Server room temperature monitoring</span>
+      </a>
+      <a class="tile" data-cat="networking" href="https://github.com/LuisRamirezv/CCNAlab-02">
+        <img src="pictures/screen.jpg" alt="" width="600" height="700">
+        <span>CCNA lab 02</span>
+      </a>
+    </div>
+  </main>
 </body>
 </html>
